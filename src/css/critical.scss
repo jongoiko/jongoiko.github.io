@@ -10,6 +10,7 @@
   --bg-color: #fdf9f4;
   --text-color: #150c21;
   --link-color: #4f71b0;
+  --semi-muted-color: #5f6164;
   --muted-color: #8c9298;
   --img-filter-invert: 0;
 }
@@ -18,6 +19,7 @@
   --bg-color: #111115;
   --text-color: #ece6f0;
   --link-color: #6b8dcb;
+  --semi-muted-color: #9ca2a9;
   --muted-color: #7a8290;
   --img-filter-invert: 1;
 }
@@ -209,7 +211,7 @@ h3 {
 
 .publication p {
   margin-bottom: 0;
-  color: var(--muted-color);
+  color: var(--semi-muted-color);
 }
 
 #footer {
